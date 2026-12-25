@@ -6,6 +6,10 @@ Assemble a workshop handout from a PDF, a scanned exercise and a sign-up form. R
 
 Sign in to **SAIUNES** to use the editor in your browser. This repository contains the guide only.
 
+![Project brief PDF template with page thumbnails and controls to merge, extract and reorder pages](https://github.com/user-attachments/assets/fbb53179-2a7b-477f-a3be-2d9e0f36643a)
+
+*Project brief PDF template with page thumbnails and controls to merge, extract and reorder pages.*
+
 ## Prepare a workshop handout
 
 1. Open the main PDF, merge the exercise pages and move the registration form to the end.
@@ -13,7 +17,7 @@ Sign in to **SAIUNES** to use the editor in your browser. This repository contai
 3. Highlight the materials list and add the room number as a text annotation.
 4. Export a PDF, reopen it and check the form entries and the smallest text on the scanned page.
 
-## Tools and features
+## Online PDF editing, merging and OCR tools
 
 | Task | What you can do |
 | --- | --- |
@@ -32,6 +36,20 @@ Sign in to **SAIUNES** to use the editor in your browser. This repository contai
 
 > [!TIP]
 > Inspect small print after compression. If a scanned page looks soft, use a gentler preset or export that page separately at a higher resolution.
+
+## What you can make
+
+Merge handouts into one file, extract pages from a longer document, fill a form or convert a scan to searchable text. Keep the source PDF before applying irreversible edits to an exported copy.
+
+## Common questions
+
+### Can I edit the original text in a scanned PDF?
+
+OCR recognizes the text in an image so you can search, extract or proofread it. Add a visible text overlay when you need to place new text on the page.
+
+### How do I split a PDF?
+
+Select one page or a range, extract it, and export the smaller PDF. Check the page order and any form fields you need to keep.
 
 ---
 
