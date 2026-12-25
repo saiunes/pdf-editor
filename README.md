@@ -4,7 +4,7 @@
 
 Assemble a workshop handout from a PDF, a scanned exercise and a sign-up form. Reorder pages, mark up the draft and export the finished document in the browser.
 
-Sign in to **SAIUNES** to use the editor in your browser. This repository contains the guide only.
+You can use **SAIUNES** PDF Editor for free in your browser.
 
 ![Project brief PDF template with page thumbnails and controls to merge, extract and reorder pages](https://github.com/user-attachments/assets/fbb53179-2a7b-477f-a3be-2d9e0f36643a)
 
